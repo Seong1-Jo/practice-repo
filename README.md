@@ -1,1 +1,4 @@
+cd : practice 
+
+
 # practice-repo
